@@ -199,14 +199,6 @@ Check out my repositories to see my latest projects and experiments.
 
 ---
 
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I’m always interested in connecting with people working on **AI, software engineering, automation, backend systems, and emerging technologies**.
